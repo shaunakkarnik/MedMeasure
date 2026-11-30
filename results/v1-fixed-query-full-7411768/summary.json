@@ -1,0 +1,109 @@
+{
+  "contextual_reference": {
+    "path": "/storage/ice1/4/3/skarnik35/medmeasure/MedMeasure/results/v1-eval-6252813",
+    "run_sha256": "a42a2864a12f652b938908f35e78e20031a17aad41039ccbfdb7c95cf2494554",
+    "predictions_sha256": "42a365e2460c3e0ede69b04d6668e10504618f30d8d82b5d356f66884accc296"
+  },
+  "groups": {
+    "all": {
+      "fixed_query": {
+        "total": 3179,
+        "finite_successes": 3128,
+        "failures": 51,
+        "status_counts": {
+          "success": 3128,
+          "empty_mask": 35,
+          "failed_fit": 16
+        },
+        "mae_mm_success_only": 6.610901869833469,
+        "mre_fraction_success_only": 0.2768598249771608,
+        "success_fraction": 0.983957219251337,
+        "below_10_percent_fraction_all_rows": 0.4784523435042466,
+        "below_10_percent_fraction_success_only": 0.4862531969309463,
+        "dice_mean_all_rows": 0.6806257007703067,
+        "iou_mean_all_rows": 0.5924808678211122
+      },
+      "contextual_query": {
+        "total": 3179,
+        "finite_successes": 3032,
+        "failures": 147,
+        "status_counts": {
+          "empty_mask": 104,
+          "success": 3032,
+          "failed_fit": 43
+        },
+        "mae_mm_success_only": 6.6233428038440465,
+        "mre_fraction_success_only": 0.2451212683528555,
+        "success_fraction": 0.9537590437244416,
+        "below_10_percent_fraction_all_rows": 0.4391318024536018,
+        "below_10_percent_fraction_success_only": 0.4604221635883905,
+        "dice_mean_all_rows": 0.6616809474515727,
+        "iou_mean_all_rows": 0.576102559686862
+      },
+      "common_success_count": 3008,
+      "common_success_errors": {
+        "fixed_query": {
+          "mae_mm": 6.530925192434261,
+          "mre": 0.2651479642139345
+        },
+        "contextual_query": {
+          "mae_mm": 6.581415150215492,
+          "mre": 0.24219826607789827
+        }
+      },
+      "fixed_minus_contextual_below_10_percentage_points": 3.9320541050644806
+    },
+    "legacy_disjoint": {
+      "fixed_query": {
+        "total": 825,
+        "finite_successes": 807,
+        "failures": 18,
+        "status_counts": {
+          "success": 807,
+          "empty_mask": 13,
+          "failed_fit": 5
+        },
+        "mae_mm_success_only": 5.753267361993683,
+        "mre_fraction_success_only": 0.3037272353471773,
+        "success_fraction": 0.9781818181818182,
+        "below_10_percent_fraction_all_rows": 0.463030303030303,
+        "below_10_percent_fraction_success_only": 0.47335811648079307,
+        "dice_mean_all_rows": 0.6555477354877451,
+        "iou_mean_all_rows": 0.5662047989201068
+      },
+      "contextual_query": {
+        "total": 825,
+        "finite_successes": 773,
+        "failures": 52,
+        "status_counts": {
+          "success": 773,
+          "empty_mask": 36,
+          "failed_fit": 16
+        },
+        "mae_mm_success_only": 7.0742605761136925,
+        "mre_fraction_success_only": 0.30792809973537133,
+        "success_fraction": 0.936969696969697,
+        "below_10_percent_fraction_all_rows": 0.38303030303030305,
+        "below_10_percent_fraction_success_only": 0.4087968952134541,
+        "dice_mean_all_rows": 0.5986304126354881,
+        "iou_mean_all_rows": 0.5140752882296575
+      },
+      "common_success_count": 766,
+      "common_success_errors": {
+        "fixed_query": {
+          "mae_mm": 5.595332884990826,
+          "mre": 0.29526391309547545
+        },
+        "contextual_query": {
+          "mae_mm": 7.030642219841013,
+          "mre": 0.30515238527570326
+        }
+      },
+      "fixed_minus_contextual_below_10_percentage_points": 7.9999999999999964
+    }
+  },
+  "experiment": "fixed-query",
+  "smoke": false,
+  "checkpoint_epoch": 3,
+  "training_epochs": 10
+}
