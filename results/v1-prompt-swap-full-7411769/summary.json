@@ -1,0 +1,56 @@
+{
+  "all": {
+    "slices": 377,
+    "patients": 41,
+    "both_targets_preferred_fraction": 0.4907161803713528,
+    "both_targets_preferred_patient_macro_fraction": 0.29342491388637865,
+    "any_mask_change_fraction": 0.9840848806366048,
+    "dice_mean": {
+      "tumor": {
+        "tumor": 0.5627987206831636,
+        "cyst": 0.041906381282402004
+      },
+      "cyst": {
+        "tumor": 0.07963052297637133,
+        "cyst": 0.3274568908909084
+      }
+    },
+    "empty_predictions": {
+      "tumor": 19,
+      "cyst": 18
+    },
+    "nonfinite_predictions": {
+      "tumor": 0,
+      "cyst": 0
+    }
+  },
+  "legacy_disjoint": {
+    "slices": 62,
+    "patients": 9,
+    "both_targets_preferred_fraction": 0.27419354838709675,
+    "both_targets_preferred_patient_macro_fraction": 0.28480531813865145,
+    "any_mask_change_fraction": 1,
+    "dice_mean": {
+      "tumor": {
+        "tumor": 0.40635895110636217,
+        "cyst": 0.04717390186597785
+      },
+      "cyst": {
+        "tumor": 0.0814837368216553,
+        "cyst": 0.2338282024081992
+      }
+    },
+    "empty_predictions": {
+      "tumor": 3,
+      "cyst": 2
+    },
+    "nonfinite_predictions": {
+      "tumor": 0,
+      "cyst": 0
+    }
+  },
+  "experiment": "prompt-swap",
+  "smoke": false,
+  "checkpoint_epoch": 5,
+  "training_epochs": 10
+}
